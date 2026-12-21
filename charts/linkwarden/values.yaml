@@ -63,7 +63,7 @@ meilisearch:
   enabled: true
   image:
     repository: getmeili/meilisearch
-    tag: v1.60.1
+    tag: v1.60.2
     pullPolicy: IfNotPresent
   persistence:
     enabled: true
